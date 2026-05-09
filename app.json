@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Shynyrau",
+    "slug": "Shynyrau",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/shynyrau.png",
+    "scheme": "shynyrau",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/shynyrau.png",
+        "backgroundImage": "./assets/images/shynyrau.png",
+        "monochromeImage": "./assets/images/shynyrau.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.khannibal.Shynyrau"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/shynyrau.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/shynyrau.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9827921b-4ea0-48e5-9d5e-7662a61aadae"
+      }
+    }
+  }
+}
